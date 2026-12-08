@@ -4,6 +4,13 @@ Code for Downloader App: 3242533
 
 ---
 
+### remux-client
+![remux-client Logo](https://github.com/lostb1t/remux/raw/main/logo.png)
+
+[remux-client](https://github.com/lostb1t/remux-client/releases)
+
+---
+
 ### StreamVault
 ![StreamVault Logo](https://avatars.githubusercontent.com/u/81252480?s=60&v=4)
 
