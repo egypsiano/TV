@@ -4,6 +4,13 @@ Code for Downloader App: 3242533
 
 ---
 
+### streamyfin
+![streamyfin Logo](https://avatars.githubusercontent.com/u/193271640?s=60&v=4)
+
+[streamyfin](https://github.com/streamyfin/streamyfin/releases)
+
+---
+
 ### remux-client
 ![remux-client Logo](https://github.com/lostb1t/remux/raw/main/logo.png)
 
